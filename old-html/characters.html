@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>熊出没 - 角色介绍</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            list-style: none;
+            text-decoration: none;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background-color: #f7f7f7;
+        }
+        .nav {
+            width: 100%;
+            height: 70px;
+            background-color: #ff8800;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 60px;
+        }
+        .nav .logo {
+            font-size: 28px;
+            color: #fff;
+            font-weight: bold;
+        }
+        .nav ul {
+            display: flex;
+            gap: 40px;
+        }
+        .nav ul li a {
+            color: #fff;
+            font-size: 17px;
+        }
+        .nav ul li a:hover {
+            color: #ffe600;
+        }
+        .container {
+            width: 85%;
+            margin: 40px auto;
+        }
+        .title {
+            font-size: 26px;
+            color: #ff7700;
+            border-left: 7px solid #ff8800;
+            padding-left: 15px;
+            margin: 50px 0 25px;
+        }
+        .role-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+        .role-card {
+            width: 180px;
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 3px 10px #ddd;
+            transition: 0.3s;
+        }
+        .role-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 20px #ccc;
+        }
+        .role-card h3 {
+            margin: 10px 0 5px;
+            color: #333;
+        }
+        .role-card p {
+            font-size: 14px;
+            color: #666;
+        }
+        footer {
+            width: 100%;
+            background: #333;
+            color: #ccc;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <div class="nav">
+        <div class="logo">🐻 熊出没</div>
+        <ul>
+            <li><a href=" ">首页</a ></li>
+            <li><a href="characters.html">角色介绍</a ></li>
+            <li><a href="movies.html">大电影</a ></li>
+            <li><a href="series.html">动画剧集</a ></li>
+            <li><a href="news.html">新闻资讯</a ></li>
+            <li><a href="quotes.html">经典语录</a ></li>
+            <li><a href="about.html">关于我们</a ></li>
+        </ul>
+    </div>
+
+    <!-- 角色内容 -->
+    <div class="container">
+        <h2 class="title">经典角色大全</h2>
+        <div class="role-list">
+            <div class="role-card">
+                <div>🐻</div>
+                <h3>熊大</h3>
+                <p>聪明稳重、有责任感，森林守护者</p >
+            </div>
+            <div class="role-card">
+                <div>🐻‍❄️</div>
+                <h3>熊二</h3>
+                <p>呆萌可爱、贪吃善良，最受欢迎角色</p >
+            </div>
+            <div class="role-card">
+                <div>👨‍🔧</div>
+                <h3>光头强</h3>
+                <p>亦正亦邪、善良心软，伐木工</p >
+            </div>
+            <div class="role-card">
+                <div>👧</div>
+                <h3>赵琳</h3>
+                <p>勇敢善良、热爱大自然的女孩</p >
+            </div>
+            <div class="role-card">
+                <div>🦌</div>
+                <h3>团子</h3>
+                <p>雪山山神，温柔强大的白色巨兽</p >
+            </div>
+            <div class="role-card">
+                <div>🧑‍🔬</div>
+                <h3>天才威</h3>
+                <p>高智商反派，科学发明家</p >
+            </div>
+            <div class="role-card">
+                <div>🐹</div>
+                <h3>洞洞幺</h3>
+                <p>天才威助手，呆萌小仓鼠</p >
+            </div>
+            <div class="role-card">
+                <div>🐒</div>
+                <h3>吉吉</h3>
+                <p>高傲自大，森林猴子首领</p >
+            </div>
+            <div class="role-card">
+                <div>🐒</div>
+                <h3>毛毛</h3>
+                <p>忠心耿耿，吉吉的跟班</p >
+            </div>
+            <div class="role-card">
+                <div>🐹</div>
+                <h3>萝卜头</h3>
+                <p>爱挖地、胆小又可爱的地鼠</p >
+            </div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        © 2026 熊出没模拟官网 | 网页设计课程作业
+    </footer>
+</body>
+</html>

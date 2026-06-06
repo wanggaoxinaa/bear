@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>熊出没官方网站 - 首页</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            list-style: none;
+            text-decoration: none;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background-color: #f7f7f7;
+        }
+        .nav {
+            width: 100%;
+            height: 70px;
+            background-color: #ff8800;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 60px;
+        }
+        .nav .logo {
+            font-size: 28px;
+            color: #fff;
+            font-weight: bold;
+        }
+        .nav ul {
+            display: flex;
+            gap: 40px;
+        }
+        .nav ul li a {
+            color: #fff;
+            font-size: 17px;
+        }
+        .nav ul li a:hover {
+            color: #ffe600;
+        }
+        .banner {
+            width: 100%;
+            height: 380px;
+            background: linear-gradient(120deg, #4fc3f7, #2196f3);
+            text-align: center;
+            color: #fff;
+            padding-top: 100px;
+        }
+        .banner h1 {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        .banner p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+        .container {
+            width: 85%;
+            margin: 40px auto;
+        }
+        .title {
+            font-size: 26px;
+            color: #ff7700;
+            border-left: 7px solid #ff8800;
+            padding-left: 15px;
+            margin: 50px 0 25px;
+        }
+        .card {
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px #ddd;
+            margin-bottom: 30px;
+        }
+        .card h3 {
+            color: #ff7700;
+            margin-bottom: 15px;
+        }
+        .card p {
+            color: #555;
+            line-height: 1.8;
+        }
+        .more-btn {
+            display: inline-block;
+            margin-top: 15px;
+            padding: 10px 20px;
+            background-color: #ff8800;
+            color: #fff;
+            border-radius: 5px;
+        }
+        .more-btn:hover {
+            background-color: #e07a00;
+        }
+        footer {
+            width: 100%;
+            background: #333;
+            color: #ccc;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <div class="nav">
+        <div class="logo">🐻 熊出没</div>
+        <ul>
+            <li><a href=" ">首页</a ></li>
+            <li><a href="characters.html">角色介绍</a ></li>
+            <li><a href="movies.html">大电影</a ></li>
+            <li><a href="series.html">动画剧集</a ></li>
+            <li><a href="news.html">新闻资讯</a ></li>
+            <li><a href="quotes.html">经典语录</a ></li>
+            <li><a href="about.html">关于我们</a ></li>
+        </ul>
+    </div>
+
+    <!-- 顶部横幅 -->
+    <div class="banner">
+        <h1>欢迎来到熊出没欢乐世界</h1>
+        <p>国产经典国民动画 · 陪伴无数孩子的童年</p >
+    </div>
+
+    <!-- 主页内容 -->
+    <div class="container">
+        <h2 class="title">走进熊出没</h2>
+        
+        <div class="card">
+            <h3>经典角色</h3>
+            <p>认识熊大、熊二、光头强等深受喜爱的经典角色，了解他们的性格与故事。</p >
+            <a href="characters.html" class="more-btn">查看更多</a >
+        </div>
+
+        <div class="card">
+            <h3>热门大电影</h3>
+            <p>从《重返地球》到《伴我“熊芯”》，每一部大电影都带来全新的冒险与感动。</p >
+            <a href="movies.html" class="more-btn">查看更多</a >
+        </div>
+
+        <div class="card">
+            <h3>经典动画剧集</h3>
+            <p>回顾《探险日记》、《怪兽计划》等经典系列，重温森林里的欢乐日常。</p >
+            <a href="series.html" class="more-btn">查看更多</a >
+        </div>
+
+        <div class="card">
+            <h3>最新资讯</h3>
+            <p>获取熊出没最新的动画动态、周边产品和主题乐园信息。</p >
+            <a href="news.html" class="more-btn">查看更多</a >
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        © 2026 熊出没模拟官网 | 网页设计课程作业
+    </footer>
+</body>
+</html>

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>熊出没 - 动画剧集</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            list-style: none;
+            text-decoration: none;
+            font-family: "微软雅黑", sans-serif;
+        }
+        body {
+            background-color: #f7f7f7;
+        }
+        .nav {
+            width: 100%;
+            height: 70px;
+            background-color: #ff8800;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 60px;
+        }
+        .nav .logo {
+            font-size: 28px;
+            color: #fff;
+            font-weight: bold;
+        }
+        .nav ul {
+            display: flex;
+            gap: 40px;
+        }
+        .nav ul li a {
+            color: #fff;
+            font-size: 17px;
+        }
+        .nav ul li a:hover {
+            color: #ffe600;
+        }
+        .container {
+            width: 85%;
+            margin: 40px auto;
+        }
+        .title {
+            font-size: 26px;
+            color: #ff7700;
+            border-left: 7px solid #ff8800;
+            padding-left: 15px;
+            margin: 50px 0 25px;
+        }
+        .drama-list {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+        }
+        .drama-item {
+            background: #fff;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px #eee;
+            text-align: center;
+            padding: 20px;
+        }
+        footer {
+            width: 100%;
+            background: #333;
+            color: #ccc;
+            text-align: center;
+            padding: 25px;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <!-- 导航栏 -->
+    <div class="nav">
+        <div class="logo">🐻 熊出没</div>
+        <ul>
+            <li><a href=" ">首页</a ></li>
+            <li><a href="characters.html">角色介绍</a ></li>
+            <li><a href="movies.html">大电影</a ></li>
+            <li><a href="series.html">动画剧集</a ></li>
+            <li><a href="news.html">新闻资讯</a ></li>
+            <li><a href="quotes.html">经典语录</a ></li>
+            <li><a href="about.html">关于我们</a ></li>
+        </ul>
+    </div>
+
+    <!-- 剧集内容 -->
+    <div class="container">
+        <h2 class="title">经典动画剧集</h2>
+        <div class="drama-list">
+            <div class="drama-item">熊出没之环球大冒险</div>
+            <div class="drama-item">熊出没之丛林总动员</div>
+            <div class="drama-item">熊出没之春日对对碰</div>
+            <div class="drama-item">熊出没之冬日乐翻天</div>
+            <div class="drama-item">熊出没之探险日记1</div>
+            <div class="drama-item">熊出没之探险日记2</div>
+            <div class="drama-item">熊出没之怪兽计划</div>
+            <div class="drama-item">熊出没之怪兽计划2</div>
+        </div>
+    </div>
+
+    <!-- 页脚 -->
+    <footer>
+        © 2026 熊出没模拟官网 | 网页设计课程作业
+    </footer>
+</body>
+</html>
